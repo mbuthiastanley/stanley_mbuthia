@@ -457,7 +457,7 @@ nav ul li a:hover::after{ width:100%; }
   margin-top: 50px;
 }
 .skill-card{
-  background: var(--surface);
+  background-color:grey;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 26px 22px;
